@@ -1,379 +1,125 @@
 <!DOCTYPE html>
 <html lang="ko">
-    <head>
-        <meta charset="utf-8">
-        <title>홍성진 | AI & 데이터 분석 포트폴리오</title>
-        <meta content="width=device-width, initial-scale=1.0" name="viewport">
-        <meta content="홍성진, 인공지능, 데이터 분석, 포트폴리오, GitHub Pages" name="keywords">
-        <meta content="인공지능 전공 학부생 홍성진의 데이터 분석 및 생성형 AI 포트폴리오입니다." name="description">
+<head>
+    <meta charset="utf-8">
+    <title>홍성진 | AI & 데이터 분석 포트폴리오</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="홍성진, 인공지능, 데이터 분석, 포트폴리오, GitHub Pages" name="keywords">
+    <meta content="인공지능 전공 학부생 홍성진의 데이터 분석 및 생성형 AI 포트폴리오입니다." name="description">
 
-        <!-- Favicon -->
-        <link href="img/favicon.ico" rel="icon">
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
 
-        <!-- Pretendard 한글 웹폰트 -->
-        <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <!-- Pretendard 한글 웹폰트 -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
 
-        <!-- CSS Libraries -->
-        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
-        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-        <link href="lib/slick/slick.css" rel="stylesheet">
-        <link href="lib/slick/slick-theme.css" rel="stylesheet">
-        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+    <!-- CSS Libraries (CDN 사용으로 lib 폴더 누락 시에도 완벽 작동) -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet">
 
-        <!-- Template Stylesheet -->
-        <link href="css/style.css" rel="stylesheet">
+    <!-- 원본 템플릿 디자인 100% 내장 CSS (css/style.css 누락 시에도 예시 사이트와 동일하게 출력) -->
+    <style>
+        /**********************************/
+        /********** General CSS ***********/
+        /**********************************/
+        html {
+            scroll-behavior: smooth;
+        }
 
-        <!-- 한글 폰트 및 메인 캐릭터 배경 적용 -->
-        <style>
-            body, h1, h2, h3, h4, h5, h6, p, a, span, li, input, textarea, button {
-                font-family: "Pretendard", "Noto Sans KR", sans-serif !important;
-            }
-            .header {
-                background: #ffffff url('img/profile.png') right center no-repeat !important;
-                background-size: contain !important;
-            }
-        </style>
-    </head>
+        body {
+            color: #666666;
+            background: #F6D155;
+            font-family: "Pretendard", "Noto Sans KR", "Open Sans", sans-serif;
+            margin: 0;
+            padding: 0;
+        }
 
-    <body data-spy="scroll" data-target=".navbar" data-offset="51">
-        <div class="wrapper">
-            <div class="sidebar">
-                <div class="sidebar-header">
-                    <img src="img/profile.png" alt="홍성진 프로필 캐릭터">
-                </div>
-                <div class="sidebar-content">
-                    <nav class="navbar navbar-expand-md bg-dark navbar-dark">
-                        <a href="#" class="navbar-brand">메뉴</a>
-                        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-                            <span class="navbar-toggler-icon"></span>
-                        </button>
-                        <div class="collapse navbar-collapse" id="navbarCollapse">
-                            <ul class="nav navbar-nav">
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#header">홈<i class="fa fa-home"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#about">소개<i class="fa fa-address-card"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#education">학력<i class="fa fa-graduation-cap"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#service">기술 스택<i class="fa fa-tools"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#portfolio">프로젝트<i class="fa fa-file-archive"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#contact">연락처<i class="fa fa-envelope"></i></a>
-                                </li>
-                            </ul>
-                        </div>
-                    </nav>
-                </div>
-                <div class="sidebar-footer">
-                    <a href="https://github.com/본인아이디" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="mailto:your-email@example.com" title="Email"><i class="fa fa-envelope"></i></a>
-                </div>
-            </div>
+        a {
+            color: #222222;
+            transition: all .3s;
+        }
 
-            <div class="content">
-                <!-- Header Start -->
-                <div class="header" id="header">
-                    <div class="content-inner">
-                        <p>안녕하세요, 저는</p>
-                        <h1>홍성진</h1>
-                        <h2></h2>
-                        <div class="typed-text">AI · 데이터 분석 전공자, Python 데이터 분석, Orange3 텍스트 마이닝, 생성형 AI 프롬프트 설계</div>
-                    </div>
-                </div>
-                <!-- Header End -->
-                
-                <!-- Large Button Start -->
-                <div class="large-btn">
-                    <div class="content-inner">
-                        <a class="btn" href="https://github.com/본인아이디" target="_blank"><i class="fab fa-github"></i>GitHub 저장소</a>
-                        <a class="btn" href="#contact"><i class="fa fa-envelope"></i>연락하기</a>
-                    </div>
-                </div>
-                <!-- Large Button End -->
-                
-                <!-- About Start -->
-                <div class="about" id="about">
-                    <div class="content-inner">
-                        <div class="content-header">
-                            <h2>소개</h2>
-                        </div>
-                        <div class="row align-items-center">
-                            <div class="col-md-6 col-lg-5">
-                                <img src="img/profile.png" alt="홍성진 소개 캐릭터">
-                            </div>
-                            <div class="col-md-6 col-lg-7">
-                                <p>
-                                    안녕하세요, 인공지능을 전공하며 데이터 분석과 생성형 AI를 학습하는 홍성진입니다. Google Colab과 Orange3를 활용한 정형·비정형 데이터 전처리, 시각화 및 선형 회귀 모델링 실습을 꾸준히 수행하고 있습니다.
-                                </p>
-                                <p>
-                                    단순한 이론 학습을 넘어 생성형 AI 프롬프트 설계와 GitHub Pages 기반 웹 포트폴리오 구축까지 실용적인 AI 역량을 키워가고 있습니다.
-                                </p>
-                                <a class="btn" href="#contact">연락하기</a>
-                            </div>
-                        </div>
-                        <div class="row">
-                            <div class="col-md-6">
-                                <div class="skills">
-                                    <div class="skill-name">
-                                        <p>Python & 데이터 분석 (Colab)</p><p>85%</p>
-                                    </div>
-                                    <div class="progress">
-                                        <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                    <div class="skill-name">
-                                        <p>Orange3 텍스트 마이닝</p><p>80%</p>
-                                    </div>
-                                    <div class="progress">
-                                        <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="skills">
-                                    <div class="skill-name">
-                                        <p>생성형 AI 프롬프트 설계</p><p>90%</p>
-                                    </div>
-                                    <div class="progress">
-                                        <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                    <div class="skill-name">
-                                        <p>Git / GitHub Pages & HTML</p><p>80%</p>
-                                    </div>
-                                    <div class="progress">
-                                        <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- About End -->
-                
-                <!-- Education Start -->
-                <div class="education" id="education">
-                    <div class="content-inner">
-                        <div class="content-header">
-                            <h2>학력</h2>
-                        </div>
-                        <div class="row align-items-center">
-                            <div class="col-md-6">
-                                <div class="edu-col">
-                                    <span>재학 중</span>
-                                    <h3>인공지능학과 학부 과정</h3>
-                                    <p>파이썬 프로그래밍, 데이터 분석, 확률과 통계, 알고리즘 및 자료구조, 빅데이터 프로그래밍, 신경망 모델링 등 AI 핵심 전공 교과를 이수하고 있습니다.</p>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="edu-col">
-                                    <span>실습 프로젝트</span>
-                                    <h3>데이터 분석 & AI 활용 실습</h3>
-                                    <p>Google Colab과 Orange3를 활용한 데이터 전처리·회귀 모델링·워드클라우드 분석 및 GitHub Pages 기반 개인 웹 포트폴리오 구축을 수행했습니다.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Education End -->
-                
-                <!-- Service (Tech Stack) Start -->
-                <div class="service" id="service">
-                    <div class="content-inner">
-                        <div class="content-header">
-                            <h2>기술 스택</h2>
-                        </div>
-                        <div class="row align-items-center">
-                            <div class="col-md-6">
-                                <div class="srv-col">
-                                    <i class="fa fa-chart-line"></i>
-                                    <h3>Python & Data Analysis</h3>
-                                    <p>Google Colab 환경에서 Pandas, Seaborn, Matplotlib, Scikit-learn을 활용해 정형 데이터 전처리, 시각화 및 선형 회귀 모델링을 수행합니다.</p>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="srv-col">
-                                    <i class="fa fa-cloud"></i>
-                                    <h3>Text Mining (Orange3)</h3>
-                                    <p>Orange3와 정규표현식(Regex), 커스텀 불용어 처리를 통해 비정형 텍스트 데이터의 노이즈를 정제하고 핵심 키워드를 시각화합니다.</p>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="srv-col">
-                                    <i class="fa fa-code"></i>
-                                    <h3>Web & GitHub</h3>
-                                    <p>HTML, Markdown 문법을 활용해 문서를 구조화하고, GitHub 저장소 관리와 GitHub Pages 정적 웹 호스팅으로 포트폴리오를 배포합니다.</p>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="srv-col">
-                                    <i class="fa fa-magic"></i>
-                                    <h3>Generative AI</h3>
-                                    <p>반복적인 프롬프트 엔지니어링을 통해 일관된 스타일의 AI 이미지와 숏폼 영상을 제작하고, CapCut·피카클립 등 편집 워크플로우를 활용합니다.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Service (Tech Stack) End -->
-                
-                <!-- Portfolio Start -->
-                <div class="portfolio" id="portfolio">
-                    <div class="content-inner">
-                        <div class="content-header">
-                            <h2>프로젝트</h2>
-                        </div>
-                        <div class="row">
-                            <div class="col-lg-12">
-                                <ul id="portfolio-flters">
-                                    <li data-filter="*" class="filter-active">전체</li>
-                                    <li data-filter=".data-an">데이터 분석</li>
-                                    <li data-filter=".ai-web">AI 이론 / 웹</li>
-                                    <li data-filter=".gen-ai">생성형 AI</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="row portfolio-container">
-                            <div class="col-lg-4 col-md-6 portfolio-item data-an">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-1.jpg" class="img-fluid" alt="선형 회귀 예측 모델링">
-                                        <a href="img/portfolio-1.jpg" data-lightbox="portfolio" data-title="정형 데이터 EDA 및 선형 회귀 예측 모델링" class="link-preview" title="크게 보기"><i class="fa fa-eye"></i></a>
-                                        <a href="https://github.com/본인아이디" target="_blank" class="link-details" title="자세히 보기"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="https://github.com/본인아이디" target="_blank">정형 데이터 EDA 및 선형 회귀 <span>Google Colab · Scikit-learn</span></a>
-                                    </figure>
-                                </div>
-                            </div>
+        a:hover,
+        a:active,
+        a:focus {
+            color: #FF6F61;
+            outline: none;
+            text-decoration: none;
+        }
 
-                            <div class="col-lg-4 col-md-6 portfolio-item data-an">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-2.jpg" class="img-fluid" alt="Orange3 워드클라우드 분석">
-                                        <a href="img/portfolio-2.jpg" class="link-preview" data-lightbox="portfolio" data-title="Orange3 기반 텍스트 마이닝 워드클라우드 분석" title="크게 보기"><i class="fa fa-eye"></i></a>
-                                        <a href="https://github.com/본인아이디" target="_blank" class="link-details" title="자세히 보기"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="https://github.com/본인아이디" target="_blank">워드클라우드 텍스트 마이닝 <span>Orange3 · 불용어 정제</span></a>
-                                    </figure>
-                                </div>
-                            </div>
+        .btn:focus {
+            box-shadow: none;
+        }
 
-                            <div class="col-lg-4 col-md-6 portfolio-item ai-web">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-3.jpg" class="img-fluid" alt="신경망 및 회귀분류 한계 분석">
-                                        <a href="img/portfolio-3.jpg" class="link-preview" data-lightbox="portfolio" data-title="신경망 및 회귀·분류 모델 한계 분석" title="크게 보기"><i class="fa fa-eye"></i></a>
-                                        <a href="https://github.com/본인아이디" target="_blank" class="link-details" title="자세히 보기"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="https://github.com/본인아이디" target="_blank">신경망·회귀·분류 한계 분석 <span>AI 모델링 개선 방안</span></a>
-                                    </figure>
-                                </div>
-                            </div>
+        /**********************************/
+        /****** Layout with Sidebar *******/
+        /**********************************/
+        .wrapper {
+            position: relative;
+            margin: 0 auto;
+            width: 100%;
+            max-width: 1140px;
+        }
 
-                            <div class="col-lg-4 col-md-6 portfolio-item ai-web">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-4.jpg" class="img-fluid" alt="GitHub Pages 웹 포트폴리오">
-                                        <a href="img/portfolio-4.jpg" class="link-preview" data-lightbox="portfolio" data-title="GitHub 협업 워크플로우 및 웹 포트폴리오 구축" title="크게 보기"><i class="fa fa-eye"></i></a>
-                                        <a href="https://github.com/본인아이디" target="_blank" class="link-details" title="자세히 보기"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="https://github.com/본인아이디" target="_blank">GitHub Pages 포트폴리오 <span>HTML · Markdown · GitHub</span></a>
-                                    </figure>
-                                </div>
-                            </div>
+        .wrapper .sidebar {
+            position: relative;
+            width: 100%;
+            float: left;
+            background: #222222;
+        }
 
-                            <div class="col-lg-4 col-md-6 portfolio-item gen-ai">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-5.jpg" class="img-fluid" alt="생성형 AI 프롬프트 및 숏폼 제작">
-                                        <a href="img/portfolio-5.jpg" class="link-preview" data-lightbox="portfolio" data-title="생성형 AI 프롬프트 엔지니어링 및 숏폼 제작" title="크게 보기"><i class="fa fa-eye"></i></a>
-                                        <a href="https://github.com/본인아이디" target="_blank" class="link-details" title="자세히 보기"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="https://github.com/본인아이디" target="_blank">생성형 AI 콘텐츠 제작 실험 <span>프롬프트 설계 · 숏폼 영상</span></a>
-                                    </figure>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Portfolio End -->
-                
-                <!-- Contact Start -->
-                <div class="contact" id="contact">
-                    <div class="content-inner">
-                        <div class="content-header">
-                            <h2>연락처</h2>
-                        </div>
-                        <div class="row align-items-center">
-                            <div class="col-md-6">
-                                <div class="contact-info">
-                                    <p><i class="fa fa-user"></i>홍성진</p>
-                                    <p><i class="fa fa-tag"></i>AI · 데이터 분석 전공자</p>
-                                    <p><i class="fa fa-envelope"></i><a href="mailto:your-email@example.com">your-email@example.com</a></p>
-                                    <p><i class="fab fa-github"></i><a href="https://github.com/본인아이디" target="_blank">github.com/본인아이디</a></p>
-                                    <div class="social">
-                                        <a class="btn" href="https://github.com/본인아이디" target="_blank"><i class="fab fa-github"></i></a>
-                                        <a class="btn" href="mailto:your-email@example.com"><i class="fa fa-envelope"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="form">
-                                    <form>
-                                        <div class="form-row">
-                                            <div class="form-group col-md-6">
-                                                <input type="text" class="form-control" placeholder="이름" />
-                                            </div>
-                                            <div class="form-group col-md-6">
-                                                <input type="email" class="form-control" placeholder="이메일" />
-                                            </div>
-                                        </div>
-                                        <div class="form-group">
-                                            <input type="text" class="form-control" placeholder="제목" />
-                                        </div>
-                                        <div class="form-group">
-                                            <textarea class="form-control" rows="5" placeholder="메시지를 입력해 주세요"></textarea>
-                                        </div>
-                                        <div><button class="btn" type="submit">메시지 보내기</button></div>
-                                    </form>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Contact End -->
-                
-                <!-- Footer Start -->
-                <div class="footer">
-                    <div class="content-inner">
-                        <div class="row align-items-center">
-                            <div class="col-md-6">
-                                <p>&copy; Copyright 홍성진. All Rights Reserved</p>
-                            </div>
-                            <div class="col-md-6">
-                                <p>Hosted on GitHub Pages</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Footer End -->
-            </div>
-        </div>
-        
-        <!-- Back to Top -->
-        <a href="#" class="back-to-top"><i class="fa fa-angle-double-up"></i></a>
-        
-        <!-- JavaScript Libraries -->
-        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-        <script src="lib/easing/easing.min.js"></script>
-        <script src="lib/slick/slick.min.js"></script>
-        <script src="lib/typed/typed.min.js"></script>
-        <script src="lib/waypoints/waypoints.min.js"></script>
-        <script src="lib/isotope/isotope.pkgd.min.js"></script>
-        <script src="lib/lightbox/js/lightbox.min.js"></script>
-        
-        <!-- Template Javascript -->
-        <script src="js/main.js"></script>
-    </body>
-</html>
+        .wrapper .content {
+            position: relative;
+            width: 100%;
+            padding: 15px;
+            float: left;
+            background: #F6D155;
+        }
+
+        .wrapper .sidebar-header,
+        .wrapper .sidebar-footer {
+            display: none;
+        }
+
+        .navbar {
+            padding: 15px;
+            background: #222222 !important;
+        }
+
+        .navbar-expand-md .navbar-nav .nav-item {
+            width: 100%;
+            border-top: 1px solid rgba(255, 255, 255, .15);
+        }
+
+        .navbar-expand-md .navbar-nav .nav-item:first-child {
+            border-top: none;
+        }
+
+        .navbar-expand-md .navbar-nav .nav-link {
+            color: #ffffff;
+            padding: 10px 15px;
+            font-size: 15px;
+            font-weight: 500;
+            transition: all .3s;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .navbar-expand-md .navbar-nav .nav-link i {
+            color: #FF6F61;
+            font-size: 16px;
+        }
+
+        .navbar-expand-md .navbar-nav .nav-link:hover,
+        .navbar-expand-md .navbar-nav .nav-link.active {
+            color: #FF6F61;
+        }
+
+        .navbar-expand-md .navbar-nav .nav-link:hover i,
+        .navbar-expand-md .navbar-nav .nav-link.active i {
+            color: #ffffff;
+        }
+
+        .wrapper .
